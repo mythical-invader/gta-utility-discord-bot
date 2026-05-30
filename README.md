@@ -7,6 +7,22 @@ A feature-rich Discord utility bot designed to manage GTA V Heist Crew lobbies a
 * **Auto-Timeout:** Active lobbies automatically close after 15 minutes to keep channels clean.
 * **MC Sale Queue:** A structured queue system (`/joinmoto`, `/done`) that tracks who is currently selling and who is next in line.
 * **Admin Controls:** Server moderators can forcefully clear queues or remove specific users to maintain order.
+  
+## 📖 How It Works in Practice
+
+Running a GTA Online crew can get chaotic, especially when trying to coordinate players for a heist or figuring out whose MC businesses to sell next. This bot solves those two specific problems:
+
+* **No More "Who wants to do a heist?" Spam**
+  * A player simply types `/startheist Cayo Perico` to open a visual lobby.
+  * Other players click the ✅ reaction on the message to join.
+  * Once the required minimum player count is reached (e.g., 2 players for Cayo), the bot announces the lobby is ready.
+  * After 15 minutes, it automatically closes the lobby to keep your Discord channels free from old, abandoned heist requests.
+
+* **A Fair, Automated Sale Queue**
+  * When multiple people need to sell their Motorcycle Club (MC) businesses, players type `/joinmoto` to enter a virtual line.
+  * The bot actively tracks and displays exactly who is currently selling.
+  * When the current seller finishes, they type `/done`.
+  * The bot automatically pings the next person in line, keeping the grind smooth, fair, and organized.
 
 ## 🛠️ Tech Stack
 * **Language:** Python 3.x
